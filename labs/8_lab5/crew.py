@@ -5,7 +5,7 @@ from crewai.project import CrewBase, agent, crew, llm, task, tool
 
 from retrieval import FileSearchTool, VectorSearchTool, WebSearchTool
 
-OLLAMA_URL = "http://100.126.157.125:11434"
+OLLAMA_URL = "http://192.168.1.26:11434"
 OLLAMA_MODEL = "gpt-oss:120b"
 
 
@@ -23,7 +23,7 @@ class AgenticRag:
             model=f"ollama_chat/{OLLAMA_MODEL}",
             base_url=OLLAMA_URL,
             temperature=0.2,
-            timeout=180,
+            timeout=1800,
         )
 
     # Tool names here are referenced in agents.yaml.
